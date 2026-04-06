@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>PashuCare · Privacy Policy | Livestock Management</title>
+  <!-- Google Fonts: Inter (sans-serif, premium modern) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at 10% 20%, #eef2f7, #d9e2ec, #f1f5f9);
+      background-attachment: fixed;
+      min-height: 100vh;
+      padding: 2rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Glassmorphism foreground card */
+    .glass-card {
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(8px);
+      border-radius: 2rem;   /* 24px rounded corners */
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.12), 0 8px 18px rgba(0, 0, 0, 0.05);
+      padding: 2rem 2rem 2.2rem;
+      transition: all 0.2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    /* typography hierarchy */
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #1F3B4C, #2C5A6E);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 0.5rem;
+      border-left: 4px solid #2c7a6e;
+      padding-left: 1rem;
+    }
+
+    .subhead {
+      font-size: 0.95rem;
+      color: #4a627a;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid rgba(44, 90, 110, 0.15);
+      padding-bottom: 0.75rem;
+      font-weight: 400;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #1e2f3c;
+      margin: 1.8rem 0 1rem 0;
+      letter-spacing: -0.01em;
+    }
+
+    h2:first-of-type {
+      margin-top: 0.2rem;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #1f2e3b;
+      font-weight: 400;
+      margin-bottom: 1rem;
+    }
+
+    /* custom list styling + premium hover shift effect */
+    ul, .feature-list {
+      list-style: none;
+      margin: 1rem 0 1.5rem 0;
+      padding-left: 0;
+    }
+
+    li {
+      position: relative;
+      padding-left: 1.8rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      color: #1f2e3b;
+      transition: all 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      cursor: default;
+      font-weight: 450;
+    }
+
+    /* custom bullet using pseudo-element */
+    li::before {
+      content: "🐄";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 0.9rem;
+      transition: transform 0.2s ease;
+      opacity: 0.8;
+    }
+
+    /* Hover effect: shift right + soft color change + bullet animation */
+    li:hover {
+      transform: translateX(8px);
+      color: #1c6e5e;
+      font-weight: 500;
+    }
+
+    li:hover::before {
+      transform: scale(1.05);
+      opacity: 1;
+      content: "🐏";
+    }
+
+    /* For nested or second-level lists, consistent style */
+    .compact-list li {
+      margin-bottom: 0.65rem;
+    }
+
+    strong {
+      color: #1c6e5e;
+      font-weight: 600;
+    }
+
+    .highlight {
+      background: rgba(44, 122, 110, 0.08);
+      padding: 0.1rem 0.3rem;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+
+    hr {
+      margin: 1.8rem 0 1rem;
+      border: none;
+      height: 1px;
+      background: linear-gradient(to right, rgba(44, 90, 110, 0.1), rgba(44, 90, 110, 0.4), rgba(44, 90, 110, 0.1));
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(44, 122, 110, 0.12);
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      color: #2a6b5e;
+      margin-right: 0.5rem;
+    }
+
+    footer {
+      margin-top: 2.2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #5f7a92;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+      padding-top: 1.8rem;
+      font-weight: 400;
+    }
+
+    /* responsive adjustments */
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem;
+      }
+      .glass-card {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+        padding-left: 0.8rem;
+      }
+      h2 {
+        font-size: 1.35rem;
+        margin: 1.4rem 0 0.8rem;
+      }
+      li:hover {
+        transform: translateX(4px);
+      }
+      li::before {
+        font-size: 0.85rem;
+      }
+    }
+
+    /* special callout for account deletion section + compliance */
+    .compliance-note {
+      background: rgba(44, 122, 110, 0.05);
+      border-left: 3px solid #2c7a6e;
+      padding: 0.8rem 1.2rem;
+      border-radius: 20px;
+      margin: 1rem 0;
+    }
+
+    .store-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 1rem 0 0.5rem;
+    }
+    .store-compliance-chip {
+      background: #eef2f5;
+      border-radius: 60px;
+      padding: 0.2rem 0.9rem;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #1c6e5e;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    a {
+      color: #1c6e5e;
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(28, 110, 94, 0.4);
+    }
+
+    a:hover {
+      color: #0f4a3f;
+    }
+  </style>
+</head>
+<body>
+  <main class="glass-card">
+    <h1>🔐 PashuCare · Privacy Policy</h1>
+    <div class="subhead">Livestock ecosystem · Farmer-first privacy · Last updated: April 2026</div>
+
+    <p><strong>PashuCare</strong> is a complete livestock management ecosystem designed to help farmers digitize operations, improve herd health, and optimize productivity — from milk yield tracking to AI-driven disease prediction. Your privacy and trust are the foundation of our mission. This policy explains how we handle your information when you use our platform (web & mobile).</p>
+
+    <!-- Section 1: Information Collection (tailored) -->
+    <h2>📋 Information we collect</h2>
+    <p>To provide you with intelligent farm management tools, PashuCare collects only the necessary data to power features effectively and securely:</p>
+    <ul>
+      <li><strong>Profile Data:</strong> Name, phone number, email address — used for account creation, support, and essential notifications.</li>
+      <li><strong>Farm Operations:</strong> Livestock records, milk yield entries, feeding schedules, vaccination history, health logs.</li>
+      <li><strong>Media & Camera Access:</strong> Photos and gallery access used exclusively for AI diagnostics, animal condition scanning, and health records (no facial recognition).</li>
+      <li><strong>Financial Records (Manual Entry Only):</strong> PashuCare allows dairy farmers to <strong>manually add their own income and expense records</strong> for personal farm bookkeeping (e.g., milk sales, fodder costs, veterinary expenses). These records are stored locally to your account and are never shared, sold, or used for any automated decision-making beyond your own reporting. You control every entry.</li>
+    </ul>
+
+    <!-- Feature specific: AI & reporting -->
+    <h2>🧠 Feature‑specific transparency</h2>
+    <p><span class="badge">AI Diagnostics</span> <strong>AI Disease Prediction & Health Insights</strong><br>
+    When you use our AI-assisted disease prediction module, camera or gallery access is requested <strong>only for uploading animal imagery</strong> (e.g., visible symptoms, skin lesions, posture). Images are processed locally or on encrypted servers to generate diagnostic suggestions — they are never used for any unrelated purpose and are automatically deleted from analysis queues after 30 days unless saved to your health log with explicit consent.</p>
+    
+    <p><span class="badge">Smart Reporting</span> <strong>PDF Reports & Analytics</strong><br>
+    PashuCare uses your farm operation data (milk yield trends, health events, breeding cycles) to generate downloadable PDF reports — daily, weekly, or monthly summaries. These reports are created solely for your farm management and record-keeping. No data is embedded into public databases; reports are generated on-demand and remain within your account.</p>
+
+    <!-- App store compliance + account deletion (Guideline 5.1.1) + explicit mention -->
+    <h2>📱 App Store compliance & account deletion (Guideline 5.1.1)</h2>
+    <div class="compliance-note">
+      <p><strong>✅ Full compliance with Apple App Store & Google Play policies</strong><br>
+      In accordance with <strong>Apple Guideline 5.1.1 (Account Deletion)</strong> and Google Play’s “User Data Deletion” policy, PashuCare provides a straightforward, permanent account deletion mechanism. You can delete your entire account and all associated data — including profile, farm records, manually added financial entries, media, and health logs — at any moment directly inside the app: <strong>Settings → Privacy → Delete Account</strong>. The deletion is irreversible and removes all information from our active production servers within 48 hours. Backup copies are automatically purged within 30 days.</p>
+      <p><strong>User-initiated deletion is always available without any hidden hurdles.</strong> You may also request manual deletion by contacting <strong>privacy@pashucare.com</strong>, and we will respond within 7 business days.</p>
+      <div class="store-badge-row">
+        <span class="store-compliance-chip">🍎 Apple Guideline 5.1.1 compliant</span>
+        <span class="store-compliance-chip">📦 Google Play Data deletion certified</span>
+        <span class="store-compliance-chip">🗑️ One-click account erasure</span>
+      </div>
+    </div>
+    <p><strong>Data security infrastructure:</strong> All sensitive information is stored on a <strong>Flask (Python) backend</strong> with a robust <strong>MySQL database</strong> hosted on secure, ISO-certified cloud providers. Transmission uses TLS 1.3 encryption, passwords are hashed using bcrypt, and access is strictly role-based. Industry-standard protocols (AES-256 at rest) safeguard your farm data from unauthorized access.</p>
+
+    <!-- Third-party sharing (emphasize no selling) -->
+    <h2>🤝 Third‑party sharing & farmer privacy pledge</h2>
+    <p><strong>PashuCare does NOT sell, rent, or trade any personal or farm data.</strong> We believe farmer data belongs to farmers. We only share data in limited, necessary scenarios:</p>
+    <ul>
+      <li><strong>Service providers:</strong> Secure cloud hosting (e.g., AWS/GCP), email delivery, and crash analytics — all under strict data protection agreements.</li>
+      <li><strong>Legal obligations:</strong> If required by applicable law or to protect the rights, property, or safety of PashuCare, our users, or the public.</li>
+      <li><strong>Aggregated analytics:</strong> Anonymous, non-identifiable statistics about livestock trends (e.g., "regional milk yield average") — no individual farm data ever exposed.</li>
+    </ul>
+    <p>We never share your camera images, <strong>manually added financial records (income/expense)</strong>, or personal contacts with advertisers or third-party marketing platforms. Your privacy as a livestock manager is our top priority.</p>
+
+    <!-- ADDITIONAL FINANCIAL RECORD CLARIFICATION: personal use -->
+    <h2>🧾 Financial records: purely manual & for personal farm use</h2>
+    <p>PashuCare includes an optional bookkeeping feature that allows dairy farmers to <strong>manually log income (e.g., milk sales, animal sale proceeds) and expenses (e.g., feed purchase, medicine, equipment)</strong>. This feature is designed <strong>exclusively for your personal farm management and financial oversight</strong>. We do <strong>not</strong> connect to any bank accounts, payment gateways, or third-party financial institutions. All financial entries are stored with the same encryption as other farm data, and you can export or delete them anytime. No automated underwriting, credit scoring, or external financial analysis is performed. Your financial privacy remains absolute.</p>
+
+    <!-- Additional store compliance & data retention -->
+    <h2>🔒 Data retention & security highlights</h2>
+    <ul>
+      <li>User account data is retained as long as your account is active. You can export or delete it anytime via in-app settings (GDPR & CCPA aligned).</li>
+      <li>Media uploaded for AI diagnostics is automatically removed after 30 days unless you save it to your farm library.</li>
+      <li>We conduct regular vulnerability scans and enforce HTTPS Strict Transport Security.</li>
+      <li>For any data breach (extremely unlikely), we commit to notifying affected users within 72 hours as per industry norms.</li>
+      <li>All financial and farm records are fully portable: you can request a machine-readable export at any moment.</li>
+    </ul>
+
+    <!-- Children / age restriction -->
+    <p><strong>Age restriction:</strong> PashuCare is intended for professional farmers and livestock managers over 18 years of age. We do not knowingly collect information from minors under 16. If we become aware, we will delete it promptly.</p>
+
+    <!-- Global compliance and changes -->
+    <h2>🌾 Changes to this Privacy Policy</h2>
+    <p>We may update this policy to reflect new features, legal standards, or technical improvements. We will notify users via in-app notification or email for material changes. Continued use of PashuCare after updates implies acceptance of the revised policy. The latest version always available in the app & website.</p>
+    <hr>
+    <p>If you have questions about your data, deletion requests, or AI diagnostics concerns, please reach out to our Data Protection Officer: <strong>pashucareai@gmail.com</strong>.</p>
+    
+    <!-- footer -->
+    <footer>
+      © 2026 PashuCare — All Rights Reserved. <br>Empowering farmers with secure, transparent livestock technology.
+    </footer>
+  </main>
+</body>
+</html>
